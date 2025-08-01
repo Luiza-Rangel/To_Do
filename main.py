@@ -11,7 +11,7 @@ while True:
     print("4- Remover Tarefa------------------")
     print("0- SAIR-----------------------------")
 
-    jogo = int(input("Jogo escolhido:"))
+    jogo = int(input("Escolha:"))
     #Verificando qual jogo foi escolhido 
     if jogo == 1: 
         insere_tarefa()

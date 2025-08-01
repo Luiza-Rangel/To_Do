@@ -16,7 +16,7 @@ def listar():
 
 def concluido():
     while True:
-        tarefa_concluida = input("Qual tarefa voce concluiu?")
+        tarefa_concluida = input("Qual tarefa voce concluiu?")       
         if tarefa_concluida not in tarefas_anotadas:
             print("Não esta na lista")
         else:
