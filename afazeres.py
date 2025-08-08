@@ -27,9 +27,16 @@ def concluido():
 def remover():
     while True:
         tarefa_remover = input("Qual tarefa voce deseja remover?")
-        if tarefa_remover not in tarefa_remover:
+        if tarefa_remover not in tarefas_anotadas:
             print("Não esta na lista")
         else:
             print("Removido ❌")
             tarefas_anotadas.remove(tarefa_remover) 
             break
+def arquivo():
+    with open("arquivo.txt", "w") as f:
+        for tarefa in tarefas_anotadas:
+            f.write(tarefa + "\n")
+
+    with open("arquivo.txt") as f:
+        print(f.read())                          
